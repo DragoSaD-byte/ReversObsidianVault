@@ -1,0 +1,9 @@
+{
+  "primary-theme@@zero-popup-blur": true,
+  "primary-theme@@interface_status-bar-style": "sb-style-slideout",
+  "primary-theme@@alt-folder-icons": true,
+  "primary-theme@@zero-popup-popdown": true,
+  "primary-theme@@interface_status-bar-item-display": "sb-item-default",
+  "primary-theme@@ribbon_styles": "ribbon-default",
+  "primary-theme@@zero-tab-anim": true
+}
